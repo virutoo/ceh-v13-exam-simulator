@@ -1,0 +1,24 @@
+# Keep local datasets, backups, course materials and generated packages private.
+*.json
+*.jsonl
+*.pdf
+*.zip
+*.sha256
+*.env
+.env.*
+*.log
+*.png
+*.jpg
+*.txt
+*.csv
+data/
+study_material/
+_work/
+release/
+backups/
+.venv/
+__pycache__/
+*.py[cod]
+node_modules/
+.DS_Store
+Thumbs.db
